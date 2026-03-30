@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    /* Primary colors */
+    --primary-clr-1: hsl(158, 36%, 37%);
+    --primary-clr-2:hsl(158, 42%, 18%);
+
+    /* Neutral colors  */
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+    --font-1: 'Montserrat', sans-serif;
+    --font-2: 'Fraunces', serif;
+
+    --fw-normal: 400;
+    --fw-bold: 700;
+    --p-size: 15px;
+
+    --mobile-width: 360px;
+    --Desktop:1440px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-1);
+    flex-direction: column;
+    background-color: var(--Cream);
+    height: 100vh;
+}
+
+
+.contain{
+    display: flex;
+    flex-direction: column;
+    max-width: var(--mobile-width);
+    background-color: var(--White);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#small-pic{
+    width:100%
+}
+
+.details{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.perfume{
+    text-transform:uppercase;
+    letter-spacing: 0.4rem;
+    color: var(--Grey);
+    font-size: var(--p-size);
+}
+
+.head{
+    font-family: var(--font-2);
+}
+
+.description{
+    color: var(--Grey);
+    font-size: var(--p-size);
+}
+
+.price{
+    font-family: var(--font-2);
+    font-weight: var(--fw-bold);
+    font-size: 2rem;
+    color: var(--primary-clr-1);
+    display: flex;
+    gap: 0.25rem;
+}
+
+.discount{
+    font-size: var(--p-size);
+    color: var(--Grey);
+    text-decoration: line-through;
+    margin-left: 10px;
+   font-family: var(--font-1);
+    align-self: center;
+    font-weight: var(--fw-normal);
+}
+
+button{
+    background-color: var(--primary-clr-1);
+    color: var(--White);
+    border: none;
+    padding: 15px;
+    font-size: var(--p-size);
+    font-weight: var(--fw-bold);
+    font-family: var(--font-1);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: var(--primary-clr-2);
+}
+
+@media screen and (min-width: 650px) {
+    .contain {
+        flex-direction: row;
+        max-width: 600px;
+        overflow: hidden;
+    }
+
+    .details {
+        max-width: 50%;
+        justify-content: center;
+    }
+    #small-pic{
+        height : 100%;
+    }
+  
+}
